@@ -1,0 +1,6 @@
+{
+  "name": "Beleprompter",
+  "description": "Modern offline teleprompter camera app with live video recording and customizable scrolling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
